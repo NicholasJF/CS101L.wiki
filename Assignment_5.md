@@ -1,7 +1,9 @@
 Check Digit
+
 A check digit is a digit that is used in a string or value that determines if the rest of the value is correct.  A formula applied to the rest of the values is applied and the value is compared against the check digit, if they are equal, then the number was likely valid.  If they are not, then a character may have been entered incorrectly. Check digits are used in ISBN library book numbers, VIN numbers on your car, Credit Card Numbers, and almost any place where data entry errors are likely to happen and must be avoided. You will want to use functions to break the program down as much as possible into smaller tasks.  While you are testing you may also want to show code words so that it is easier to test. We’ve again given you a set of unit tests to pass.  We have not defined the functions in the solution but will give you the function signatures that are required.  You may add extra functions.
 
 Check Digit Program
+
 The Linda Hall library wants to come up with a new library card numbering system for students.  The card number’s first 5characters areA-Z, which will normally be the first five characters of the student's name.  The next character at index 5is a string value of either 1, 2, or 3 which represents the different schools; SCE, School of Law, or College of Arts and Sciences.  The character at index 6is either 1, 2, 3, or 4.  These are the grade levels; Freshman, Sophomore, Junior, and Senior. The next 2 characters are 0-9, and the last character at index 9 is the check digit to verify the previous values.  The last character is also 0-9.
 The formula is the sum of all the values at indexes from 0-8.  The value at each position is the value of the character multiplied by the index+1.  We take the modulus of the final value and 10 to get the check digit value.
 Validations
