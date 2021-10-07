@@ -24,8 +24,10 @@ Value 1 returns Freshman, 2 returns Sophomore, 3 returns Junior,4 returns Senior
 **verify_check_digit function** takes a library card number as a string and returns a tuple (2 values) a boolean and if the library card is valid then if the error is, the input string is not length 10; then it returns False, "The length of the number given must be 10." If the error is, one of the first 5 characters is not [A-Z], then returns False, "The first 5 characters must be A-Z, the invalid character is at 3 is %." If the error is one of the characters from index 7-9 is not [0-9]; then it returns False, "The last 3 characters must be 0-9, the invalid character is at 7 is X." If the error is the character at index 5 is not a 1, 2 or 3; then it returns False "The sixth character must be 1 2 or 3." If the error is the character at index 6 is not a 1, 2, 3, or 4; then it returns False, "The seventh character must be 1 2 3 or 4." If the error is the check digit at index 9 is not correct; then it returns false, "Check Digit X does not match calculated value Y." If no error it returns True, ""
 
 Source_Code:
+
 ![Image2Code1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_5/Screen_shots/Code1.PNG)
 ![Image2Code2](https://github.com/NicholasJF/CS101L/blob/main/Assignment_5/Screen_shots/Code2.PNG)
 ![Image2Code3](https://github.com/NicholasJF/CS101L/blob/main/Assignment_5/Screen_shots/Code3.PNG)
 Screen_shots:
+
 ![Image4Output1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_5/Screen_shots/Output1.PNG)
