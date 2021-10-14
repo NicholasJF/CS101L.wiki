@@ -13,18 +13,29 @@ Program Requirements:
 Development Notes : The string module has some useful constants.  Strings of only upper case characters, lower case characters, digits.
 
 >>> import string
+
 >>> string.ascii_uppercase'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+
 >>>Strings have two methods that could be useful.  .lower()and .upper().  These methods return a string that is lowercased or upper cased respectively.abcLower = "ABC".lower()  # abcLower is "abc"abcUpper = "abc".upper()  # abcUpper is "ABC"
 The membership operator in can be useful as well, but is not required.
 Strings have a method .find() that will return a -1 if the substring or character provided is not in the string.
+
 >>> "ABC".find("Z")-1
+
 >>> "ABC".find("A")0
+
 >>>String indexing will probably be useful here as well. •You can use the Python chr() and ord() function get the numeric value of each character and change it back to a character.
+
 >>> ch = "A"
+
 >>> ch_value = ord(ch)
+
 >>> ch'A'
+
 >>> ch_value65
+
 >>> ch_new = chr(ch_value + 2)
+
 >>> ch_new'C'
 
 Source_Code:
