@@ -22,3 +22,5 @@ Output:
 ![Image7Output4](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Out2-1.PNG)
 ![Image8Output5](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Out2-2.PNG)
 ![Image9Output6](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Out2-3.PNG)
+
+The Outputs show possible invalid entries and how they are repeated. It also shows if the program is run correctly then the file will output a file. The output files are also shown.
