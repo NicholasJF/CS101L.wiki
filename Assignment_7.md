@@ -6,3 +6,11 @@ Source_Code:
 ![Image1Code1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Code1.PNG)
 ![Image2Code2](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Code2.PNG)
 ![Image3Code3](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Code3.PNG)
+
+Output:
+![Image4Output1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Out1out1.PNG)
+![Image5Output2](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Out1.PNG)
+![Image6Output3](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Out2out2.PNG)
+![Image7Output4](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Out2-1.PNG)
+![Image8Output5](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Out2-2.PNG)
+![Image9Output6](https://github.com/NicholasJF/CS101L/blob/main/Assignment_7/Screen_Shots/Lab7Out2-3.PNG)
