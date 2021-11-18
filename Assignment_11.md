@@ -16,8 +16,10 @@ Using the clock class we've built create a program to ask a user for hours, minu
 Source_code:
 ![Image1Code1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_11/Screen_shots/Lab11code1.PNG)
 ![Image1Code1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_11/Screen_shots/Lab11code2.PNG)
-
+First I created a class called clock. in the init def I passed self, hour, minute, second, and clocktype as the argument. The clocktype is by default 0. In init I also had self.half which using if and else statements to set it either to am or pm. This is based on what the 24 hour is when called. Next self.hour1 is converted to a 12-hour clock based on the self.hour, this is done with if/else statements. Next, the __str__ method is defined. I return either the 12-hour clock format or a 24-hour clock format depending on the clocktype. The final part of the class is the tick method Using if/else statements  I either add one to the second or set it to zero when it's 59 seconds and add 1 to minute. The same is applied to when minute and adds 1 to an hour. If the hour is 24 then the whole clock is reset to zero upon the tick. For the main code first I import time. I ask for the user to input hour, minute, and second. This is done by using a for loop to run through each option that is in a list. The answers are appended to a blank list. Using try/except and if/else statements I ensure only valid inputs are entered. Finally, I use a while True to continuously print the clock, tick time, and time.sleep(1). This is done to repeat every second.
 Output:
+
 ![Image1Code1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_11/Screen_shots/Lab11out1.PNG)
 ![Image1Code1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_11/Screen_shots/Lab11out2.PNG)
 ![Image1Code1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_11/Screen_shots/Lab11out3.PNG)
+The output shows the user entering the input and both possible clock types. Each clock type shows the tick method in action and how it changes a second, minute, and an hour. 
