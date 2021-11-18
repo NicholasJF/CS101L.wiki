@@ -1,7 +1,7 @@
 **Clock**
 We’ll use our skills to create a clock class that can keep track of hours, minutes, and seconds. You should be able to create an instance with values for hours, minutes, and seconds.  You’ll want to make a new class with a __ini__ method.  You’ll want to set the attributes for an hour, minute, and second in the init.
 
-**__str__** method
+__str__ method
 Create a string override method so that the hour, minute, seconds output with a nice 24-hour format style.  It should output as 02:10:15 for the example above.  In order to output leading zeros, you can use .format like below.
 
 Adding to our clock example tick method
