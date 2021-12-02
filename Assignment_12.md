@@ -82,3 +82,14 @@ Create a Circle class that inherits from the Point class.  The init parameters w
 **Creating a CircleFilled class**
 
 Create a CircleFilled class that inherits from the Circle class.  The init parameters will be x1, y1, radius, color and fill color.  Use the same tactics we learned from earlier to only save the new fill color in the instance and test your results. In the draw action, you should call the Circle draw_action method as we did with BoxFilled, but call fillcolor, begin_fill first, and then end_fill afterward.
+
+Source_code:
+
+![Image1Code1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_12/Screen_Shots/Lab12code1.PNG)
+![Image2Code2](https://github.com/NicholasJF/CS101L/blob/main/Assignment_12/Screen_Shots/Lab12code2.PNG)
+
+First The turtle module was imported for later use. Next, the point class was created,  it takes self, x, y, and color as parameters. Using the turtle module it goes to the x and y coordinates and places a dot. The next class defined was box class, it took parameters self, x1, y1, width, height, and color. The class inherited the parameters from the point class for __init__, done with super.  Using a for loop and turtle.forward() and turtle.right() the first forward is the width and the second is the height. After that, the next class was boxfilled. It inherited all parameters except fillcolor from box __init__. Turtle.color was set to the base color and the fill color. Using begin_fill and end_fill with box's draw_action in between it creates a filled box. The second to last class created was circle. circle inherited the parameters from point __init__ with the exception of radius. Using turtle.circle with the radius passed through it to create the circle. The final class is circlefilled. It has all the parameters of circle with the exception on fillcolor. It inherited the parameter from circle __init__. Turtle.color was set to the base color and the fill color. Next in the method draw_action using begin_fill and end_fill with circle's draw_action in between it creates a filled circle. The main code consists of running through each class as an example.
+
+Output:
+![Image3Out1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_12/Screen_Shots/Lab12out1.PNG)
+The output is an example gotten by running through each class. This shows the point, box, box filled, circle, and circle filled.
