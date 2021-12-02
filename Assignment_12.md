@@ -17,6 +17,7 @@ In some of the classes, we want to create a class that draws a filled shape.  In
 **Creating our super class**
 Create a solution for the project and enter the following
 
+
 class point(object):
 
     def __init__(self, x, y, color):
@@ -66,12 +67,16 @@ Remember to draw the box, the turtle will already be heading to the right.  So y
 We didn’t create a draw() method for our object.  When we call draw() it can’t find draw in our box class, so it checks for draw in our superclass ( point ).  It calls draw in the super class which draws our specific draw_action method in Box.  Again, the super class did some of the work setting our turtle object up to draw consistently and all we had to do in draw_action was to draw the box.
 
 **Create BoxFilled class**
+
 Create another class in the solution called BoxFilled that inherits from Box. Then create an init method that takes x1, y1, width, height, color, and fillcolor as parameters.Call super().__init__() method. Remember we are inheriting from Box this time so pass it the values that Box needs to be instantiated. ( we don't’ have to pass self to the super init )
 
 Now create a draw_action method for the BoxFilledclass.  We already know how to draw a box and have that code in our Box class.  So instead of repeating that code, we’ll call our box class as shown below Box.
 draw_action(self)
 
 **Creating a Circle class**
+
 Create a Circle class that inherits from the Point class.  The init parameters will be x1, y1, radius, and color.  Make sure you call the init for the superclass. You’ll have to save the radius. In the draw_action called turtle. circle() and pass the radius to draw a circle.
+
 **Creating a CircleFilled class**
+
 Create a CircleFilled class that inherits from the Circle class.  The init parameters will be x1, y1, radius, color and fill color.  Use the same tactics we learned from earlier to only save the new fill color in the instance and test your results. In the draw action, you should call the Circle draw_action method as we did with BoxFilled, but call fillcolor, begin_fill first, and then end_fill afterward.
