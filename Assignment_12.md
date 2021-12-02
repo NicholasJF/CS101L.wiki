@@ -15,6 +15,7 @@ Experiment with turning left and right, and drawing lines.  Keep in mind that wh
 In some of the classes, we want to create a class that draws a filled shape.  In which case we need to use turtle.fillcolor(color), turtle.begin_fill(),and turtle.end_fill()
 
 **Creating our super class**
+
 Create a solution for the project and enter the following
 
 
@@ -52,6 +53,7 @@ class point(object):
 
 
 **The Box Subclass**
+
 In your solution create a new class called Box that inherits from PointNow create an __init__ method that has parameters; self, x1, y1, width, height, color. Since we are inherited from point, we can have the superclass set up our instance by calling super().__init__(x1, y1, color).
 After that in the init you want to set the width and height for the self instance. Test your new class in the shell. Make sure you can access the attributes for the class.
 
