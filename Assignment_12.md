@@ -5,37 +5,61 @@ Turtle
 We’re going to use the turtle module to draw on the screen a little.  Take a few minutes to get familiar with turtle.
 Once you do the first turtle. forward(), you’ll notice it opens a new window that has the line you’ve just drawn.
 Experiment with turning left and right, and drawing lines.  Keep in mind that when we are drawing a box or a circle, the direction of the turtle may not be at the angle we intend.  Some of the skills we’re going to need is are
+
     ●turtle.right( angle )
+
     ●turtle.forward( distance )
+
     ●turtle.circle( radius )
+
 In some of the classes, we want to create a class that draws a filled shape.  In which case we need to use turtle.fillcolor(color), turtle.begin_fill(),and turtle.end_fill()
 
 **Creating our super class**
 Create a solution for the project and enter the following
 
 class point(object):
+
     def __init__(self, x, y, color):
+
         self.x = x
+
         self.y = y
+
         self.color = color
+
     def draw(self):
+
         '''goes to loction and sets pen down as the color indicated'''
+
         turtle.penup()
+
         turtle.goto(self.x, self.y)
+
         turtle.pendown()
+
         turtle.color(self.color)
+
         turtle.setheading(0)
+
         self.draw_action()
+
     def draw_action(self):
+
         '''places a dot'''
+
         turtle.dot()
+
 
 **The Box Subclass**
 In your solution create a new class called Box that inherits from PointNow create an __init__ method that has parameters; self, x1, y1, width, height, color. Since we are inherited from point, we can have the superclass set up our instance by calling super().__init__(x1, y1, color).
 After that in the init you want to set the width and height for the self instance. Test your new class in the shell. Make sure you can access the attributes for the class.
+
 Now create a draw_action method for how to draw the box.
+
 def draw_action(self):
+
     """Draws a box """
+
 
 Remember to draw the box, the turtle will already be heading to the right.  So you should move forward by the width for the instance, turn right by 90 degrees, then move forward by the height, turn right by 90 degrees again, draw a line for the width, turn right again and draw a line for the length of the height.
 
