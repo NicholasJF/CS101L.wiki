@@ -97,9 +97,12 @@ Source_code:
 ![Image1Code1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_13/Screen_Shots/Lab13codeGrades.PNG)
 ![Image2Cod2](https://github.com/NicholasJF/CS101L/blob/main/Assignment_13/Screen_Shots/Lab13codeUnittest.PNG)
 
+The source code of Grades defines three functions.  The functions are a total, an average, and a median. The total consists of just a sum of the list. The average divides the sum by the length of the list. If the list is empty it returns math.nan, to do this we imported the math module at the top. For the mdeian function if the list is empty it raises a value error, if the length is even then the two medians will be averaged then returned. For the odd length list just the normal median will be returned. 
+The source code for the Unittest runs through 8 tests. For the total function, we test that the list returns a correct total and that when the list is empty the list returns 0. For the average function, we test for two separate outputs with varying list lengths and that they output the correct info. The final test for the average function test that when the list is empty is will return math.nan. For the median function, we test for both an even and odd length list, that the correct median is outputted. For the final test, we test that an empty list will return a ValueError.
+
 Output:
 
 ![Image3out1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_13/Screen_Shots/Lab13out2.PNG)
 ![Image4out2](https://github.com/NicholasJF/CS101L/blob/main/Assignment_13/Screen_Shots/Lab13out1.PNG)
 
-
+The first output shows the results of the rest when only 2 tests were finished. For the first output, the test for total with an empty list was changed to 1 to test if it was working. The incorrect test passed a failure showing the test is functioning. The output shows the result of the test when all tests pass. The second output shows all 8 tests working correctly. The second output also shows what would happen if the median function failed to raise a ValueError.
