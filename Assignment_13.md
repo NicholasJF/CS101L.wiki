@@ -77,7 +77,7 @@ Create a Median Function
 
     b.The median of [5, 2, 1, 3] is 2.5  When there are 2 middle numbers you average the 2 numbers.  Sorted we get [1, 2, 3, 5].  Since we have an even number of numbers we have 2 numbers in the middle ( 2 and 3 ).  We average those and return the value.
 
-2.Write 2 tests in the test module.  One for each of the above examples in parts a and b. 
+2. Write 2 tests in the test module.  One for each of the above examples in parts a and b. 
 
 3. What happens when we call median with an empty list?
 
@@ -90,4 +90,16 @@ Create a Median Function
     with self.assertRaises(ValueError):
     result = Grades.median([])
 
-5.Make sure you test your new exception by removing the raise ValueErrorand if statement to see if your test function reports a failed test.
+5. Make sure you test your new exception by removing the raise ValueErrorand if statement to see if your test function reports a failed test.
+
+Source_code:
+
+![Image1Code1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_13/Screen_Shots/Lab13codeGrades.PNG)
+![Image2Cod2](https://github.com/NicholasJF/CS101L/blob/main/Assignment_13/Screen_Shots/Lab13codeUnittest.PNG)
+
+Output:
+
+![Image3out1](https://github.com/NicholasJF/CS101L/blob/main/Assignment_13/Screen_Shots/Lab13out2.PNG)
+![Image4out2](https://github.com/NicholasJF/CS101L/blob/main/Assignment_13/Screen_Shots/Lab13out1.PNG)
+
+
